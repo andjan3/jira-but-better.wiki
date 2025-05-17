@@ -11,8 +11,8 @@
   - **actions/** – Backend logic separated by domain  
     (e.g., board, column, task, user, user-task actions for CRUD operations and assignments)  
   - **api/auth/** – Exports GET and POST handlers from the authentication logic module (`@/auth`), which manages login, registration, and session handling using NextAuth.  
-  - **login/** – Renders the login page using the LoginForm component, which handles user input, validation, and authentication logic.  
-  - **register/** – Renders the registration page using the RegisterForm component, responsible for user signup with validation and submission.  
+    - **login/** – Renders the login page using the LoginForm component, which handles user input, validation, and authentication logic.  
+    - **register/** – Renders the registration page using the RegisterForm component, responsible for user signup with validation and submission.  
   - **context/** – Provides a shared context for board-related data, primarily across board-components.  
   - **layout/** – Root Layout component.  
   - **page/** – Renders the landing page.  
@@ -22,7 +22,7 @@
 - **lib/** – Utility functions and helpers (e.g., priority label converters, general utils).  
 - **prisma/** – Prisma schema and migrations for database structure and migrations.  
 - **styles/** – Global styles and CSS files.  
-- **auth.config.ts, middleware.ts, providers.tsx** – Authentication configuration and middleware.
+- **auth.config.ts, middleware.ts, providers.tsx** – Authentication configuration and middleware.  
 
 ## Data Flow
 1. User interacts with UI in Frontend.
