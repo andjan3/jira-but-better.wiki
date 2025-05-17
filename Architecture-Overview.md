@@ -22,7 +22,7 @@
 - **lib/** – Utility functions and helpers (e.g., priority label converters, general utils).  
 - **prisma/** – Prisma schema and migrations for database structure and migrations.  
 - **styles/** – Global styles and CSS files.  
-- **auth.config.ts, middleware.ts, providers.tsx** – Authentication configuration and middleware.  
+- **auth.config.ts, middleware.ts, providers.tsx** – Authentication configuration and middleware. The authentication uses NextAuth with a credentials provider and JWT session strategy. 
 
 ## Data Flow
 1. User interacts with UI in Frontend.
