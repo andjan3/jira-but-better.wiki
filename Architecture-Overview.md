@@ -1,5 +1,5 @@
 ## Tech Stack
-- **Frontend:** Next.js, Tailwind CSS, ShadCN UI, hello-pangea/dnd (for drag-and-drop functionality)
+- **Frontend:** Next.js, Typescript, Tailwind CSS, ShadCN UI, hello-pangea/dnd (for drag-and-drop functionality)
 - **Backend:** Next.js server actions and client actions, Prisma ORM
 - **Database:** PostgreSQL (hosted on Neon)
 - **Authentication:** NextAuth
