@@ -18,7 +18,7 @@
   - **page/** – Renders the landing page.  
   - **providers/** – Wraps the application with NextAuth provider.  
 - **components/** – Reusable UI components, organized by feature (board, dashboard, dialogs, editor, forms, layout, popover, UI primitives etc), handling UI and interaction logic.  
-- **hooks/** – Custom React hooks (e.g., drag-and-drop logic, mobile detection).  
+- **hooks/** – Custom hooks (e.g., drag-and-drop logic, mobile detection).  
 - **lib/** – Utility functions and helpers (e.g., priority label converters, general utils).  
 - **prisma/** – Prisma schema and migrations for database structure and migrations.  
 - **styles/** – Global styles and CSS files.  
