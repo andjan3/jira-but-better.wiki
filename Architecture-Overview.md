@@ -24,12 +24,6 @@
 - **styles/** – Global styles and CSS files.  
 - **auth.config.ts, middleware.ts, providers.tsx** – Authentication configuration and middleware. The authentication uses NextAuth with a credentials provider and JWT session strategy. 
 
-## Data Flow
-1. User interacts with UI in Frontend.
-2. Requests to backend actions for CRUD operations and logic.
-3. Backend uses Prisma ORM with a defined schema to query and update the PostgreSQL database.
-4. Authentication and session management via NextAuth.
-
 ## Deployment
 - Hosted on Vercel for frontend and backend.
 - PostgreSQL database hosted on Neon.
